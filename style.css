@@ -1,0 +1,40 @@
+img {
+    width: 250px;
+}
+
+body { 
+    text-align: center;
+    font-family: sans-serif;
+    background-color: #2353ff;
+    color: rgb(31, 244, 56);
+    margin: 10px;
+}
+
+button { 
+    background-color: blue;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: red;
+}
+
+@keyframes move {
+    0% { left: 0px; }
+    50% { left: 100px; }
+    100% { left: 0px; }
+}
+
+.box{
+    position: relative; 
+    animation: move 2s infinite;
+}
+@keyframes fadeInOut { 
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); } 
+    100% { transform: rotate(360deg);}
+}
