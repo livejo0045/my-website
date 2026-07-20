@@ -5,13 +5,13 @@ img {
 body { 
     text-align: center;
     font-family: sans-serif;
-    background-color: #2353ff;
+    background-color: #ffffff;
     color: rgb(31, 244, 56);
     margin: 10px;
 }
 
 button { 
-    background-color: blue;
+    background-color: rgb(255, 255, 255);
     transition: 0.3s;
 }
 
